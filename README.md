@@ -4,7 +4,7 @@
 ![Rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/Joppy26/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/rank.svg)
 ![Reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/Joppy26/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/reward.svg)
 
-Entry for the MakeFun bounty: https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438
+Entry for the MakeFun bounty: [One Image Prompt That Always Works](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
 Running `main.py` writes exactly two lines to `/output/entry.txt` (or `./entry.txt` when `/output` does not exist), 134 characters total including the newline between them, with no trailing newline:
 
